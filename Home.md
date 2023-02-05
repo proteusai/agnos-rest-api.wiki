@@ -1,7 +1,7 @@
 Welcome to the agnos-rest-api wiki!
 
 -----
-
+```
 Document {
   design: #Design,
   envs: [#Environment]
@@ -37,3 +37,4 @@ Provider {
     }
   },
 }
+```
